@@ -3,3 +3,4 @@ streamlit
 pytest
 pg8000
 supabase
+plotly
